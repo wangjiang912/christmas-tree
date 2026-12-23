@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+   <meta charset="UTF-8">
+   <title>正在进入圣诞树…</title>
+   <style>
+     body {
+       margin: 0;
+       min-height: 100vh;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background: #050d1a;
+       color: #fff;
+       font-family: sans-serif;
+     }
+   </style>
+ </head>
+ <body>
+   <div>正在点亮圣诞树…</div>
+   <script>
+     // 这里就是你子文件夹里的真页面
+     const target = "圣诞树-本地版/index.html";
+     window.location.replace(encodeURI(target));
+   </script>
+   <!-- 万一 JS 没跑，给个手动入口 -->
+   <noscript>
+     <a href=" ">点这里进入</a >
+   </noscript>
+ </body>
+ </html>
