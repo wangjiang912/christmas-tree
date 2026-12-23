@@ -1,0 +1,19 @@
+﻿来源与许可 / Credits & License
+==============================
+
+页面本体来自开源项目：
+  https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo
+  作者：Pan Wang，MIT License（见 LICENSE-原项目.txt）
+
+本项目（Grand Luxury Tree）使用 Three.js (MIT) 与 Google MediaPipe
+Tasks-Vision（Apache-2.0）及其官方手部关定位模型 hand_landmarker
+（Apache-2.0，下载自 storage.googleapis.com/mediapipe-models）。
+
+本文件夹内所做的改动（均为本地使用便利，未改变原有视觉与交互设计）：
+  1. 把 three.js / 后处理链等依赖打进单文件，去掉对外部 CDN 的依赖
+  2. 手势模型与 wasm 内置到 mediapipe/，手势识别完全离线可用
+  3. 控件文案中文化并移到底部居中；新增拖拽上传照片、O 键选图
+  4. 帧率自适应降载（像素比封顶 + 实测帧率降档）
+  5. 手势链路诊断面板；本地启动脚本（Windows / macOS）
+
+转发给朋友时请保留本文件与 LICENSE-原项目.txt，这是 MIT 许可的要求。
